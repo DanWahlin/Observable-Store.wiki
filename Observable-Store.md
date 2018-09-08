@@ -25,6 +25,6 @@ Open the `samples` folder and follow the instructions provided in the readme fil
 
 ### Using Observable Store
 
-* Using Observable Store with Angular
-* Using Observable Store with React
+* [Using Observable Store with Angular](Using-Observable-Store-with-Angular)
+* [Using Observable Store with React](Using-Observable-Store-with-React)
 
